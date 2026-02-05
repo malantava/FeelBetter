@@ -1,0 +1,436 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		450B0B392D36E5570082F058 /* LineChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 450B0B382D36E5570082F058 /* LineChartView.swift */; };
+		4529A5232D5A7CC5000F5D63 /* CreateTagView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4529A5222D5A7CC5000F5D63 /* CreateTagView.swift */; };
+		4529A5272D5A8273000F5D63 /* TagListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4529A5262D5A8273000F5D63 /* TagListView.swift */; };
+		4532C4F22D09F4CB006AC9C5 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4532C4F12D09F4CA006AC9C5 /* Constants.swift */; };
+		453818DC2D5E6BCA00F04F81 /* TagView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 453818DB2D5E6BCA00F04F81 /* TagView.swift */; };
+		45535EE52D0608B1008992BF /* FeelBetterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45535EE42D0608B1008992BF /* FeelBetterApp.swift */; };
+		45535EE72D0608B1008992BF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45535EE62D0608B1008992BF /* ContentView.swift */; };
+		45535EE92D0608B4008992BF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 45535EE82D0608B4008992BF /* Assets.xcassets */; };
+		45535EEC2D0608B4008992BF /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 45535EEB2D0608B4008992BF /* Preview Assets.xcassets */; };
+		45535EEE2D0608B4008992BF /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45535EED2D0608B4008992BF /* Persistence.swift */; };
+		45535EF12D0608B4008992BF /* FeelBetter.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 45535EEF2D0608B4008992BF /* FeelBetter.xcdatamodeld */; };
+		45535EF92D060A9F008992BF /* SwiftUICharts in Frameworks */ = {isa = PBXBuildFile; productRef = 45535EF82D060A9F008992BF /* SwiftUICharts */; };
+		45EDE0E12D0B0BFD000B6EFF /* PlusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45EDE0E02D0B0BFD000B6EFF /* PlusView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		450B0B382D36E5570082F058 /* LineChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineChartView.swift; sourceTree = "<group>"; };
+		4529A5222D5A7CC5000F5D63 /* CreateTagView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateTagView.swift; sourceTree = "<group>"; };
+		4529A5262D5A8273000F5D63 /* TagListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagListView.swift; sourceTree = "<group>"; };
+		4532C4F12D09F4CA006AC9C5 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		453818DB2D5E6BCA00F04F81 /* TagView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagView.swift; sourceTree = "<group>"; };
+		45535EE12D0608B1008992BF /* FeelBetter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FeelBetter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		45535EE42D0608B1008992BF /* FeelBetterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeelBetterApp.swift; sourceTree = "<group>"; };
+		45535EE62D0608B1008992BF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		45535EE82D0608B4008992BF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		45535EEB2D0608B4008992BF /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		45535EED2D0608B4008992BF /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		45535EF02D0608B4008992BF /* FeelBetter.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = FeelBetter.xcdatamodel; sourceTree = "<group>"; };
+		45EDE0E02D0B0BFD000B6EFF /* PlusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlusView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		45535EDE2D0608B1008992BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45535EF92D060A9F008992BF /* SwiftUICharts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4529A5242D5A820F000F5D63 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				4532C4F12D09F4CA006AC9C5 /* Constants.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		4529A5252D5A8242000F5D63 /* Tag */ = {
+			isa = PBXGroup;
+			children = (
+				4529A5222D5A7CC5000F5D63 /* CreateTagView.swift */,
+				4529A5262D5A8273000F5D63 /* TagListView.swift */,
+				453818DB2D5E6BCA00F04F81 /* TagView.swift */,
+			);
+			path = Tag;
+			sourceTree = "<group>";
+		};
+		45535ED82D0608B1008992BF = {
+			isa = PBXGroup;
+			children = (
+				45535EE32D0608B1008992BF /* FeelBetter */,
+				45535EE22D0608B1008992BF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		45535EE22D0608B1008992BF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				45535EE12D0608B1008992BF /* FeelBetter.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		45535EE32D0608B1008992BF /* FeelBetter */ = {
+			isa = PBXGroup;
+			children = (
+				45535EE42D0608B1008992BF /* FeelBetterApp.swift */,
+				45535EE62D0608B1008992BF /* ContentView.swift */,
+				450B0B382D36E5570082F058 /* LineChartView.swift */,
+				45EDE0E02D0B0BFD000B6EFF /* PlusView.swift */,
+				4529A5252D5A8242000F5D63 /* Tag */,
+				4529A5242D5A820F000F5D63 /* Utilities */,
+				45535EE82D0608B4008992BF /* Assets.xcassets */,
+				45535EED2D0608B4008992BF /* Persistence.swift */,
+				45535EEF2D0608B4008992BF /* FeelBetter.xcdatamodeld */,
+				45535EEA2D0608B4008992BF /* Preview Content */,
+			);
+			path = FeelBetter;
+			sourceTree = "<group>";
+		};
+		45535EEA2D0608B4008992BF /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				45535EEB2D0608B4008992BF /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		45535EE02D0608B1008992BF /* FeelBetter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45535EF42D0608B4008992BF /* Build configuration list for PBXNativeTarget "FeelBetter" */;
+			buildPhases = (
+				45535EDD2D0608B1008992BF /* Sources */,
+				45535EDE2D0608B1008992BF /* Frameworks */,
+				45535EDF2D0608B1008992BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FeelBetter;
+			packageProductDependencies = (
+				45535EF82D060A9F008992BF /* SwiftUICharts */,
+			);
+			productName = FeelBetter;
+			productReference = 45535EE12D0608B1008992BF /* FeelBetter.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		45535ED92D0608B1008992BF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1310;
+				LastUpgradeCheck = 1310;
+				TargetAttributes = {
+					45535EE02D0608B1008992BF = {
+						CreatedOnToolsVersion = 13.1;
+					};
+				};
+			};
+			buildConfigurationList = 45535EDC2D0608B1008992BF /* Build configuration list for PBXProject "FeelBetter" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 45535ED82D0608B1008992BF;
+			packageReferences = (
+				45535EF72D060A9F008992BF /* XCRemoteSwiftPackageReference "SwiftUICharts" */,
+			);
+			productRefGroup = 45535EE22D0608B1008992BF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				45535EE02D0608B1008992BF /* FeelBetter */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		45535EDF2D0608B1008992BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45535EEC2D0608B4008992BF /* Preview Assets.xcassets in Resources */,
+				45535EE92D0608B4008992BF /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		45535EDD2D0608B1008992BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45535EEE2D0608B4008992BF /* Persistence.swift in Sources */,
+				453818DC2D5E6BCA00F04F81 /* TagView.swift in Sources */,
+				4529A5272D5A8273000F5D63 /* TagListView.swift in Sources */,
+				45535EF12D0608B4008992BF /* FeelBetter.xcdatamodeld in Sources */,
+				45EDE0E12D0B0BFD000B6EFF /* PlusView.swift in Sources */,
+				450B0B392D36E5570082F058 /* LineChartView.swift in Sources */,
+				45535EE72D0608B1008992BF /* ContentView.swift in Sources */,
+				45535EE52D0608B1008992BF /* FeelBetterApp.swift in Sources */,
+				4529A5232D5A7CC5000F5D63 /* CreateTagView.swift in Sources */,
+				4532C4F22D09F4CB006AC9C5 /* Constants.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		45535EF22D0608B4008992BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		45535EF32D0608B4008992BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		45535EF52D0608B4008992BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FeelBetter/Preview Content\"";
+				DEVELOPMENT_TEAM = CFN4879W3U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationLandscapeLeft;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MartsCorp.FeelBetter;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		45535EF62D0608B4008992BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FeelBetter/Preview Content\"";
+				DEVELOPMENT_TEAM = CFN4879W3U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationLandscapeLeft;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MartsCorp.FeelBetter;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		45535EDC2D0608B1008992BF /* Build configuration list for PBXProject "FeelBetter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45535EF22D0608B4008992BF /* Debug */,
+				45535EF32D0608B4008992BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45535EF42D0608B4008992BF /* Build configuration list for PBXNativeTarget "FeelBetter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45535EF52D0608B4008992BF /* Debug */,
+				45535EF62D0608B4008992BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		45535EF72D060A9F008992BF /* XCRemoteSwiftPackageReference "SwiftUICharts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/willdale/SwiftUICharts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		45535EF82D060A9F008992BF /* SwiftUICharts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 45535EF72D060A9F008992BF /* XCRemoteSwiftPackageReference "SwiftUICharts" */;
+			productName = SwiftUICharts;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		45535EEF2D0608B4008992BF /* FeelBetter.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				45535EF02D0608B4008992BF /* FeelBetter.xcdatamodel */,
+			);
+			currentVersion = 45535EF02D0608B4008992BF /* FeelBetter.xcdatamodel */;
+			path = FeelBetter.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 45535ED92D0608B1008992BF /* Project object */;
+}
